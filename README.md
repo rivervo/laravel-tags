@@ -15,7 +15,7 @@
 - [Settings](#settings)
 - [Testing](#testing)
 - [Differences from PHP](#differences-from-php)
-- [Not yet ported (planned for 0.2)](#not-yet-ported-planned-for-02)
+- [Not yet ported (planned for a later release)](#not-yet-ported-planned-for-a-later-release)
 - [License](#license)
 
 ## Installation
@@ -156,7 +156,7 @@ The tests port the PHP package's `TagTest`, `HasTagsTest` and `HasTagsScopesTest
 - `find_or_create` with one string is `find_or_create_one`; `has_tag` with an id is `has_tag_id`.
 - Changing a tag's name: set the whole `Translations` with `update!`. PHP also lets you assign a string to `$tag->name`.
 
-## Not yet ported (planned for 0.2)
+## Not yet ported (planned for a later release)
 
 - Assigning tags while creating a model (`'tags' => [...]` in `create`, the `tags` mutator): attach them after `create!`.
 - `tagsTranslated()` (`name_translated` / `slug_translated` columns in the query): use `name_translated()` on each tag.

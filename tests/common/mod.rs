@@ -21,6 +21,8 @@ impl Hooks for TestModel {
     }
 }
 
+laravel::db::migrations!(fn migrations = "tests/database/migrations");
+
 pub fn configure(config: impl Fn(&mut TagsConfig) + Send + Sync + 'static) -> ApplicationBuilder {
     Application::configure()
         .for_testing(env!("CARGO_MANIFEST_DIR"))
@@ -29,7 +31,7 @@ pub fn configure(config: impl Fn(&mut TagsConfig) + Send + Sync + 'static) -> Ap
             providers.add(TagsServiceProvider);
         })
         .with_config(move |settings, _| config(settings.section_mut::<TagsConfig>()))
-        .with_migrations(laravel::db::migrations!("tests/database/migrations"))
+        .with_migrations(migrations())
         .refresh_database()
 }
 
