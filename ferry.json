@@ -1,0 +1,11 @@
+{
+  "ports": "spatie/laravel-tags",
+  "parity": "partial",
+  "missing": [
+    "Assigning tags while creating a model (tags attribute in create)",
+    "tagsTranslated() scope (name_translated / slug_translated columns)",
+    "Custom tag model (tag_model setting)",
+    "Custom pivot class (taggable.class_name)",
+    "Touching the parent model after syncing tags (touchIfTouching)"
+  ]
+}
