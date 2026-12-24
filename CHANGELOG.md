@@ -4,6 +4,10 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## Unreleased
 
+## 0.5.0 — 2026-12-24
+
+- Requires laravel-rust 0.5 and laravel-translatable 0.5 (no code changes). Applications on laravel-rust 0.4 stay on the previous release. The current locale of tags is now the application's locale (`laravel::lang::locale()`), through laravel-translatable 0.5, as PHP's `Tag::getLocale()` reads `app()->getLocale()`.
+
 ## 0.4.0 — 2026-12-17
 
 - Requires laravel-rust 0.4 and laravel-translatable 0.4 (no code changes; thanks @MElkmeshi, #1). Applications on laravel-rust 0.3 stay on the previous release.
