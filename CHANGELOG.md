@@ -4,6 +4,11 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## Unreleased
 
+## 0.6.0 — 2026-12-30
+
+- Requires laravel-rust 0.7 and laravel-translatable 0.6 (no code changes). Applications on laravel-rust 0.5 stay on the previous release. This release covers both laravel-rust 0.6 and 0.7. The `tags` and `taggables` tables are named explicitly, and `foreign_id("tag_id").constrained()` still points at `tags` under laravel-rust 0.6's new plural rules.
+- Cargo.lock updated to the latest compatible dependencies.
+
 ## 0.5.0 — 2026-12-24
 
 - Requires laravel-rust 0.5 and laravel-translatable 0.5 (no code changes). Applications on laravel-rust 0.4 stay on the previous release. The current locale of tags is now the application's locale (`laravel::lang::locale()`), through laravel-translatable 0.5, as PHP's `Tag::getLocale()` reads `app()->getLocale()`.
